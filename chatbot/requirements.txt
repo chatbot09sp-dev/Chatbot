@@ -1,0 +1,8 @@
+flask
+flask-cors
+requests
+spacy
+sympy
+redis
+python-dotenv
+gunicorn
